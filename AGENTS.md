@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio
+- All portfolio copy, projects, skills and timeline live in src/data/portfolioData.ts; components only read from it (user edits content there after GitHub sync).
+- Themes are `[data-theme]` blocks in src/styles.css overriding the shadcn tokens; switch via ThemeProvider in src/components/portfolio/theme.tsx. Never hard-code theme colors in components.
+- Heavy pointer effects (tilt, parallax, magnetic) are gated on useFinePointer() so touch devices skip them.
